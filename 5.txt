@@ -1,4 +1,2 @@
-Good Morning
-cs students
-computer science 
-new commit changes
+Good morning
+good afternoon
